@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:25:35Z",
+ "generated_at": "2026-12-27T12:19:48Z",
  "weeks": [
   "2026-09-27",
   "2026-10-04",
@@ -13,7 +13,8 @@
   "2026-11-29",
   "2026-12-06",
   "2026-12-13",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-27"
  ],
  "issues": [
   {
@@ -106,15 +107,22 @@
    "url": "2026/12/20/summary-en.html",
    "signals_seen": 323,
    "items_kept": 13
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Plastic Signal Weekly — 2026-12-27",
+   "url": "2026/12/27/summary-en.html",
+   "signals_seen": 225,
+   "items_kept": 10
   }
  ],
  "totals": {
-  "issues": 13,
-  "items": 206,
-  "signals_seen": 2905,
+  "issues": 14,
+  "items": 216,
+  "signals_seen": 3130,
   "sources": 12,
-  "avg_score": 5.37,
-  "high_signal": 51
+  "avg_score": 5.38,
+  "high_signal": 54
  },
  "pillars": [
   {
@@ -132,6 +140,7 @@
     3,
     1,
     3,
+    0,
     0
    ]
   },
@@ -150,7 +159,8 @@
     3,
     5,
     0,
-    0
+    0,
+    1
    ]
   },
   {
@@ -168,7 +178,8 @@
     1,
     3,
     2,
-    2
+    2,
+    1
    ]
   },
   {
@@ -186,7 +197,8 @@
     2,
     4,
     5,
-    3
+    3,
+    2
    ]
   },
   {
@@ -204,7 +216,8 @@
     0,
     4,
     2,
-    5
+    5,
+    3
    ]
   },
   {
@@ -222,7 +235,8 @@
     0,
     1,
     1,
-    0
+    0,
+    1
    ]
   },
   {
@@ -240,7 +254,8 @@
     0,
     3,
     1,
-    2
+    2,
+    1
    ]
   },
   {
@@ -258,6 +273,7 @@
     0,
     0,
     0,
+    1,
     1
    ]
   }
@@ -279,10 +295,11 @@
     3,
     3,
     3,
-    1
+    1,
+    0
    ],
    "avg_score": 5.6,
-   "share": 0.146
+   "share": 0.139
   },
   {
    "name": "Polypropylene (PP)",
@@ -300,14 +317,15 @@
     4,
     3,
     2,
-    1
+    1,
+    0
    ],
    "avg_score": 5.59,
-   "share": 0.131
+   "share": 0.125
   },
   {
    "name": "PET / polyester",
-   "count": 25,
+   "count": 26,
    "by_week": [
     1,
     3,
@@ -321,14 +339,15 @@
     2,
     2,
     1,
-    2
+    2,
+    1
    ],
-   "avg_score": 5.68,
-   "share": 0.121
+   "avg_score": 5.65,
+   "share": 0.12
   },
   {
    "name": "Bio-based & biodegradable",
-   "count": 16,
+   "count": 17,
    "by_week": [
     1,
     0,
@@ -342,10 +361,11 @@
     1,
     4,
     2,
-    0
+    0,
+    1
    ],
-   "avg_score": 5.31,
-   "share": 0.078
+   "avg_score": 5.47,
+   "share": 0.079
   },
   {
    "name": "Engineering & high-performance",
@@ -363,10 +383,11 @@
     0,
     1,
     0,
+    0,
     0
    ],
    "avg_score": 5.27,
-   "share": 0.053
+   "share": 0.051
   },
   {
    "name": "PVC",
@@ -384,16 +405,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "avg_score": 5.0,
-   "share": 0.024
+   "share": 0.023
   }
  ],
  "drivers": [
   {
    "name": "Capacity moves & investment",
-   "count": 70,
+   "count": 72,
    "by_week": [
     6,
     6,
@@ -407,14 +429,15 @@
     3,
     6,
     5,
-    1
+    1,
+    2
    ],
-   "avg_score": 5.31,
-   "share": 0.34
+   "avg_score": 5.32,
+   "share": 0.333
   },
   {
    "name": "Resin prices & feedstock",
-   "count": 57,
+   "count": 58,
    "by_week": [
     3,
     4,
@@ -428,14 +451,15 @@
     5,
     7,
     2,
-    0
+    0,
+    1
    ],
-   "avg_score": 5.3,
-   "share": 0.277
+   "avg_score": 5.34,
+   "share": 0.269
   },
   {
    "name": "Recycled content & claims",
-   "count": 45,
+   "count": 46,
    "by_week": [
     2,
     6,
@@ -449,14 +473,15 @@
     2,
     5,
     3,
-    3
+    3,
+    1
    ],
-   "avg_score": 5.64,
-   "share": 0.218
+   "avg_score": 5.65,
+   "share": 0.213
   },
   {
    "name": "EPR & packaging law",
-   "count": 33,
+   "count": 35,
    "by_week": [
     3,
     2,
@@ -470,14 +495,15 @@
     1,
     5,
     4,
-    4
+    4,
+    2
    ],
-   "avg_score": 5.85,
-   "share": 0.16
+   "avg_score": 5.83,
+   "share": 0.162
   },
   {
    "name": "M&A & partnerships",
-   "count": 28,
+   "count": 30,
    "by_week": [
     4,
     1,
@@ -491,10 +517,11 @@
     1,
     1,
     2,
+    2,
     2
    ],
-   "avg_score": 5.04,
-   "share": 0.136
+   "avg_score": 5.03,
+   "share": 0.139
   },
   {
    "name": "Chemical & enzymatic recycling",
@@ -512,10 +539,11 @@
     1,
     2,
     1,
-    2
+    2,
+    0
    ],
    "avg_score": 5.58,
-   "share": 0.092
+   "share": 0.088
   },
   {
    "name": "AI & digital",
@@ -533,14 +561,15 @@
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "avg_score": 5.21,
-   "share": 0.068
+   "share": 0.065
   },
   {
    "name": "Textiles",
-   "count": 12,
+   "count": 13,
    "by_week": [
     0,
     2,
@@ -554,14 +583,15 @@
     0,
     2,
     0,
+    1,
     1
    ],
-   "avg_score": 5.58,
-   "share": 0.058
+   "avg_score": 5.54,
+   "share": 0.06
   },
   {
    "name": "Medical & healthcare",
-   "count": 11,
+   "count": 12,
    "by_week": [
     0,
     0,
@@ -575,10 +605,33 @@
     0,
     1,
     0,
+    1,
     1
    ],
-   "avg_score": 5.09,
-   "share": 0.053
+   "avg_score": 5.08,
+   "share": 0.056
+  },
+  {
+   "name": "Automotive & EV",
+   "count": 11,
+   "by_week": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "avg_score": 5.0,
+   "share": 0.051
   },
   {
    "name": "Bans & chemical restrictions",
@@ -596,31 +649,11 @@
     0,
     2,
     2,
-    1
+    1,
+    0
    ],
    "avg_score": 5.5,
-   "share": 0.049
-  },
-  {
-   "name": "Automotive & EV",
-   "count": 10,
-   "by_week": [
-    2,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1
-   ],
-   "avg_score": 5.0,
-   "share": 0.049
+   "share": 0.046
   },
   {
    "name": "Trade, tariffs & duties",
@@ -638,10 +671,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "avg_score": 5.71,
-   "share": 0.034
+   "share": 0.032
   },
   {
    "name": "Mechanical recycling",
@@ -659,137 +693,138 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "avg_score": 5.43,
-   "share": 0.034
+   "share": 0.032
   }
  ],
  "theme_momentum": {
   "Polymer": [
    {
-    "name": "Polyethylene (PE/HDPE/LDPE)",
-    "recent": 4,
-    "earlier": 26,
-    "delta": 0.0146
+    "name": "PET / polyester",
+    "recent": 3,
+    "earlier": 23,
+    "delta": 0.0329
    },
    {
     "name": "Bio-based & biodegradable",
-    "recent": 2,
-    "earlier": 14,
-    "delta": 0.0047
-   },
-   {
-    "name": "PET / polyester",
-    "recent": 3,
-    "earlier": 22,
-    "delta": 0.0045
-   },
-   {
-    "name": "Polypropylene (PP)",
-    "recent": 3,
-    "earlier": 24,
-    "delta": -0.0006
+    "recent": 1,
+    "earlier": 16,
+    "delta": -0.009
    },
    {
     "name": "PVC",
     "recent": 0,
     "earlier": 5,
-    "delta": -0.0129
+    "delta": -0.012
    },
    {
     "name": "Engineering & high-performance",
     "recent": 0,
     "earlier": 11,
-    "delta": -0.0284
+    "delta": -0.0264
+   },
+   {
+    "name": "Polypropylene (PP)",
+    "recent": 1,
+    "earlier": 26,
+    "delta": -0.0331
+   },
+   {
+    "name": "Polyethylene (PE/HDPE/LDPE)",
+    "recent": 1,
+    "earlier": 29,
+    "delta": -0.0403
    }
   ],
   "Driver": [
    {
     "name": "EPR & packaging law",
-    "recent": 8,
-    "earlier": 25,
-    "delta": 0.0988
-   },
-   {
-    "name": "Bans & chemical restrictions",
-    "recent": 3,
-    "earlier": 7,
-    "delta": 0.0432
-   },
-   {
-    "name": "Recycled content & claims",
     "recent": 6,
-    "earlier": 39,
-    "delta": 0.0219
-   },
-   {
-    "name": "Automotive & EV",
-    "recent": 2,
-    "earlier": 8,
-    "delta": 0.0202
-   },
-   {
-    "name": "Chemical & enzymatic recycling",
-    "recent": 3,
-    "earlier": 16,
-    "delta": 0.02
+    "earlier": 29,
+    "delta": 0.1068
    },
    {
     "name": "M&A & partnerships",
     "recent": 4,
-    "earlier": 24,
-    "delta": 0.0198
+    "earlier": 26,
+    "delta": 0.0551
+   },
+   {
+    "name": "Automotive & EV",
+    "recent": 2,
+    "earlier": 9,
+    "delta": 0.0372
    },
    {
     "name": "Medical & healthcare",
-    "recent": 1,
+    "recent": 2,
     "earlier": 10,
-    "delta": -0.0054
+    "delta": 0.0348
    },
    {
     "name": "Textiles",
-    "recent": 1,
+    "recent": 2,
     "earlier": 11,
-    "delta": -0.0079
+    "delta": 0.0324
+   },
+   {
+    "name": "Chemical & enzymatic recycling",
+    "recent": 2,
+    "earlier": 17,
+    "delta": 0.018
+   },
+   {
+    "name": "Recycled content & claims",
+    "recent": 4,
+    "earlier": 42,
+    "delta": 0.0167
+   },
+   {
+    "name": "Bans & chemical restrictions",
+    "recent": 1,
+    "earlier": 9,
+    "delta": 0.0078
    },
    {
     "name": "AI & digital",
     "recent": 1,
     "earlier": 13,
-    "delta": -0.0131
+    "delta": -0.0018
    },
    {
     "name": "Mechanical recycling",
     "recent": 0,
     "earlier": 7,
-    "delta": -0.018
+    "delta": -0.0168
    },
    {
     "name": "Trade, tariffs & duties",
     "recent": 0,
     "earlier": 7,
-    "delta": -0.018
+    "delta": -0.0168
    },
    {
     "name": "Capacity moves & investment",
-    "recent": 6,
-    "earlier": 64,
-    "delta": -0.0425
+    "recent": 3,
+    "earlier": 69,
+    "delta": -0.0776
    },
    {
     "name": "Resin prices & feedstock",
-    "recent": 2,
-    "earlier": 55,
-    "delta": -0.1009
+    "recent": 1,
+    "earlier": 57,
+    "delta": -0.1076
    }
   ]
  },
  "top_tags": [
   {
    "name": "packaging",
-   "count": 21,
-   "issues": 9,
+   "count": 22,
+   "issues": 10,
    "by_week": [
     2,
     1,
@@ -803,7 +838,8 @@
     1,
     4,
     0,
-    0
+    0,
+    1
    ]
   },
   {
@@ -823,7 +859,29 @@
     1,
     1,
     2,
+    0,
     0
+   ]
+  },
+  {
+   "name": "plastics recycling",
+   "count": 15,
+   "issues": 10,
+   "by_week": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    3,
+    1,
+    0,
+    4,
+    1,
+    1,
+    1
    ]
   },
   {
@@ -843,6 +901,7 @@
     2,
     1,
     1,
+    0,
     0
    ]
   },
@@ -863,27 +922,8 @@
     1,
     2,
     1,
-    2
-   ]
-  },
-  {
-   "name": "plastics recycling",
-   "count": 14,
-   "issues": 9,
-   "by_week": [
-    1,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    3,
-    1,
-    0,
-    4,
-    1,
-    1
+    2,
+    0
    ]
   },
   {
@@ -903,13 +943,14 @@
     1,
     0,
     0,
-    1
+    1,
+    0
    ]
   },
   {
    "name": "EPR",
-   "count": 12,
-   "issues": 8,
+   "count": 13,
+   "issues": 9,
    "by_week": [
     2,
     0,
@@ -923,13 +964,14 @@
     0,
     2,
     1,
+    1,
     1
    ]
   },
   {
    "name": "plastic packaging",
-   "count": 12,
-   "issues": 9,
+   "count": 13,
+   "issues": 10,
    "by_week": [
     1,
     3,
@@ -943,6 +985,7 @@
     0,
     1,
     0,
+    1,
     1
    ]
   },
@@ -963,6 +1006,7 @@
     0,
     0,
     1,
+    0,
     0
    ]
   },
@@ -983,7 +1027,29 @@
     0,
     2,
     4,
+    0,
     0
+   ]
+  },
+  {
+   "name": "M&A",
+   "count": 9,
+   "issues": 8,
+   "by_week": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1003,7 +1069,8 @@
     1,
     1,
     0,
-    1
+    1,
+    0
    ]
   },
   {
@@ -1023,25 +1090,27 @@
     1,
     1,
     1,
+    0,
     0
    ]
   },
   {
-   "name": "M&A",
+   "name": "rPET",
    "count": 8,
    "issues": 7,
    "by_week": [
     1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
     2,
     0,
+    0,
+    0,
+    0,
+    0,
     1,
     1,
+    1,
+    1,
+    0,
     0,
     1
    ]
@@ -1063,6 +1132,7 @@
     1,
     1,
     1,
+    0,
     0
    ]
   },
@@ -1083,26 +1153,7 @@
     0,
     0,
     1,
-    1
-   ]
-  },
-  {
-   "name": "rPET",
-   "count": 7,
-   "issues": 6,
-   "by_week": [
     1,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
     0
    ]
   },
@@ -1123,7 +1174,8 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ]
   },
   {
@@ -1143,7 +1195,8 @@
     0,
     0,
     1,
-    1
+    1,
+    0
    ]
   },
   {
@@ -1163,7 +1216,29 @@
     1,
     1,
     0,
+    0,
     0
+   ]
+  },
+  {
+   "name": "investment",
+   "count": 6,
+   "issues": 6,
+   "by_week": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
    ]
   },
   {
@@ -1183,6 +1258,7 @@
     0,
     0,
     1,
+    0,
     0
    ]
   },
@@ -1203,26 +1279,7 @@
     0,
     0,
     0,
-    2
-   ]
-  },
-  {
-   "name": "investment",
-   "count": 5,
-   "issues": 5,
-   "by_week": [
-    1,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
+    2,
     0
    ]
   },
@@ -1242,6 +1299,7 @@
     1,
     0,
     1,
+    0,
     0,
     0
    ]
@@ -1263,184 +1321,186 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
   {
-   "name": "microplastics",
-   "count": 4,
-   "issues": 3,
+   "name": "PPWR",
+   "count": 5,
+   "issues": 5,
    "by_week": [
     0,
-    2,
     0,
     0,
     0,
+    1,
     0,
-    0,
+    1,
     0,
     0,
     0,
     1,
     1,
-    0
+    0,
+    1
    ]
   }
  ],
  "rising_tags": [
   {
-   "name": "flexible packaging",
-   "recent": 4,
-   "earlier": 6,
-   "delta": 0.0247
-  },
-  {
-   "name": "2027",
+   "name": "EU regulation",
    "recent": 2,
    "earlier": 1,
-   "delta": 0.0149
+   "delta": 0.0172
   },
   {
-   "name": "PBT",
+   "name": "research",
    "recent": 2,
    "earlier": 1,
-   "delta": 0.0149
+   "delta": 0.0172
   },
   {
    "name": "packaging EPR",
    "recent": 2,
    "earlier": 4,
-   "delta": 0.0111
+   "delta": 0.0137
   },
   {
-   "name": "chemical recycling",
-   "recent": 3,
-   "earlier": 11,
-   "delta": 0.0103
-  },
-  {
-   "name": "automotive",
+   "name": "M&A",
    "recent": 2,
-   "earlier": 5,
-   "delta": 0.0098
-  },
-  {
-   "name": "regulation",
-   "recent": 2,
-   "earlier": 5,
-   "delta": 0.0098
+   "earlier": 7,
+   "delta": 0.0102
   },
   {
    "name": "3D printing",
    "recent": 1,
    "earlier": 1,
-   "delta": 0.0068
+   "delta": 0.008
   },
   {
    "name": "California SB 54",
    "recent": 1,
    "earlier": 1,
-   "delta": 0.0068
+   "delta": 0.008
   },
   {
-   "name": "EU regulation",
+   "name": "LCP",
    "recent": 1,
    "earlier": 1,
-   "delta": 0.0068
+   "delta": 0.008
+  },
+  {
+   "name": "beverage containers",
+   "recent": 1,
+   "earlier": 1,
+   "delta": 0.008
+  },
+  {
+   "name": "end of waste",
+   "recent": 1,
+   "earlier": 1,
+   "delta": 0.008
+  },
+  {
+   "name": "ethylene",
+   "recent": 1,
+   "earlier": 1,
+   "delta": 0.008
   }
  ],
  "cooling_tags": [
   {
-   "name": "packaging",
+   "name": "injection molding",
    "recent": 0,
-   "earlier": 21,
-   "delta": -0.0265
+   "earlier": 15,
+   "delta": -0.0176
   },
   {
    "name": "polypropylene",
+   "recent": 0,
+   "earlier": 15,
+   "delta": -0.0176
+  },
+  {
+   "name": "packaging",
    "recent": 1,
-   "earlier": 14,
-   "delta": -0.0096
+   "earlier": 21,
+   "delta": -0.0154
   },
   {
-   "name": "bioplastics",
+   "name": "capacity expansion",
    "recent": 0,
-   "earlier": 7,
-   "delta": -0.0088
+   "earlier": 11,
+   "delta": -0.0129
   },
   {
-   "name": "rPET",
+   "name": "flexible packaging",
    "recent": 0,
-   "earlier": 7,
-   "delta": -0.0088
+   "earlier": 10,
+   "delta": -0.0117
   },
   {
-   "name": "PET",
-   "recent": 1,
-   "earlier": 12,
-   "delta": -0.0071
-  },
-  {
-   "name": "capacity",
+   "name": "polyethylene",
    "recent": 0,
-   "earlier": 5,
-   "delta": -0.0063
+   "earlier": 9,
+   "delta": -0.0105
   }
  ],
  "pillar_momentum": [
   {
    "name": "Regulations & Compliance",
-   "recent": 7,
-   "earlier": 32,
-   "delta": 0.0805
+   "recent": 8,
+   "earlier": 34,
+   "delta": 0.1717
   },
   {
-   "name": "Supply Chain & Feedstock",
-   "recent": 8,
-   "earlier": 46,
-   "delta": 0.0393
+   "name": "Future Materials",
+   "recent": 2,
+   "earlier": 1,
+   "delta": 0.0818
   },
   {
    "name": "Material Performance",
    "recent": 3,
-   "earlier": 14,
-   "delta": 0.0329
-  },
-  {
-   "name": "Future Materials",
-   "recent": 1,
-   "earlier": 1,
-   "delta": 0.0315
+   "earlier": 15,
+   "delta": 0.0527
   },
   {
    "name": "Research & Patents",
    "recent": 1,
-   "earlier": 5,
-   "delta": 0.0091
+   "earlier": 6,
+   "delta": 0.0124
   },
   {
    "name": "Recycling Technologies",
-   "recent": 4,
-   "earlier": 30,
-   "delta": -0.0194
+   "recent": 3,
+   "earlier": 32,
+   "delta": -0.0354
   },
   {
-   "name": "Market & Business",
-   "recent": 3,
-   "earlier": 25,
-   "delta": -0.0286
+   "name": "Supply Chain & Feedstock",
+   "recent": 5,
+   "earlier": 51,
+   "delta": -0.0469
   },
   {
    "name": "Sustainable Materials",
-   "recent": 0,
+   "recent": 1,
    "earlier": 26,
-   "delta": -0.1453
+   "delta": -0.0912
+  },
+  {
+   "name": "Market & Business",
+   "recent": 0,
+   "earlier": 28,
+   "delta": -0.1451
   }
  ],
  "regions": [
   {
    "name": "United States",
-   "count": 69,
+   "count": 71,
    "by_week": [
     6,
     9,
@@ -1454,12 +1514,13 @@
     3,
     5,
     2,
-    4
+    4,
+    2
    ]
   },
   {
    "name": "European Union",
-   "count": 34,
+   "count": 36,
    "by_week": [
     2,
     3,
@@ -1473,7 +1534,8 @@
     1,
     8,
     2,
-    3
+    3,
+    2
    ]
   },
   {
@@ -1492,12 +1554,13 @@
     0,
     2,
     1,
+    0,
     0
    ]
   },
   {
    "name": "Canada",
-   "count": 7,
+   "count": 8,
    "by_week": [
     0,
     1,
@@ -1511,6 +1574,7 @@
     0,
     2,
     0,
+    1,
     1
    ]
   },
@@ -1525,6 +1589,7 @@
     1,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -1549,6 +1614,7 @@
     0,
     0,
     1,
+    0,
     0
    ]
   },
@@ -1567,6 +1633,7 @@
     1,
     3,
     2,
+    0,
     0,
     0
    ]
@@ -1587,6 +1654,7 @@
     0,
     0,
     1,
+    0,
     0
    ]
   },
@@ -1603,6 +1671,7 @@
     0,
     1,
     1,
+    0,
     0,
     0,
     0,
@@ -1625,6 +1694,7 @@
     0,
     1,
     0,
+    0,
     0
    ]
   },
@@ -1642,6 +1712,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -1663,6 +1734,7 @@
     1,
     0,
     0,
+    0,
     0
    ]
   }
@@ -1670,11 +1742,11 @@
  "sources": [
   {
    "name": "PlasticsToday",
-   "count": 98
+   "count": 101
   },
   {
    "name": "Resource Recycling",
-   "count": 41
+   "count": 44
   },
   {
    "name": "Recycling processes",
@@ -1682,15 +1754,15 @@
   },
   {
    "name": "PCR and renewable materials",
-   "count": 13
+   "count": 14
   },
   {
    "name": "EU regulatory sources",
-   "count": 11
+   "count": 13
   },
   {
    "name": "Customer value and product design",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Emerging polymers and materials AI",
@@ -1720,15 +1792,15 @@
  "actions": [
   {
    "name": "Request evidence",
-   "count": 129
+   "count": 132
   },
   {
    "name": "Track",
-   "count": 50
+   "count": 55
   },
   {
    "name": "Verify",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Other",
@@ -1912,6 +1984,35 @@
    ],
    "next_action": "Confirm producer registration and fee status with CAA for Oregon, Colorado and California, and track CalRecycle's Dec. 27, 2026 SB 54 plan deadline.",
    "action": "Verify"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "regulation-compliance",
+   "pillar_name": "Regulations & Compliance",
+   "rank": 1,
+   "title": "Congress passes recycling grants and plastics data mandates",
+   "url": "https://resource-recycling.com/policy-now/2026/12/22/congress-passes-recycling-grants-data-mandates/",
+   "score": 8.0,
+   "channel": "rss",
+   "source": "Resource Recycling",
+   "published": "2026-12-22",
+   "summary": "The Sam Graves Water Resources Development Act of 2026 (HR 11424), passed by both chambers (Senate Dec. 19) and awaiting signature, authorizes $30 million/year for rural recycling grants in fiscal 2027–2031 and extends EPA Solid Waste Infrastructure for Recycling (SWIFR) grants through 2030. It codifies a federal recycling definition and directs EPA, within two to three years, to inventory MRFs by state, report domestic and export per-ton bale prices including plastics, study decade-long diversion including plastics, and report on compostable packaging; the funds are authorized, not appropriated.",
+   "tags": [
+    "US federal legislation",
+    "recycling policy",
+    "plastics recycling",
+    "MRF data reporting",
+    "SWIFR grants"
+   ],
+   "themes": [
+    "Polymer: Bio-based & biodegradable",
+    "Driver: Resin prices & feedstock"
+   ],
+   "regions": [
+    "United States"
+   ],
+   "next_action": "Track signature status and EPA implementation notices, and verify the planned scope of plastics bale-price and MRF reporting before relying on it for sourcing or qualification.",
+   "action": "Track"
   },
   {
    "issue": "2026-09-27",
@@ -3255,6 +3356,63 @@
    ],
    "next_action": "Obtain the full Commission guidance and verify its scope, applicable dates, and documentation requirements against the Single-Use Plastics Directive.",
    "action": "Request evidence"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "supply-chain",
+   "pillar_name": "Supply Chain & Feedstock",
+   "rank": 1,
+   "title": "Canada Plastics Pact study: 30% recycled content needs CAD $1B, policy certainty",
+   "url": "https://resource-recycling.com/plastics/2026/12/22/policy-is-both-lever-and-risk-canada-pact-says/",
+   "score": 6.0,
+   "channel": "rss",
+   "source": "Resource Recycling",
+   "published": "2026-12-22",
+   "summary": "Canada Plastics Pact’s November executive summary, by Delphi from about 50 interviews and modeling, estimates Canadian plastic packaging post-consumer recycled (PCR) content at 5% in 2025 and models a 30% scenario requiring about CAD $1 billion in one-time sorting and recycling capacity investment, adding about CAD $855 million in annual direct GDP and 6,420 direct jobs. It calls policy the biggest lever for circular investment and a key risk, noting the federal recycled-content mandate has stalled amid litigation over the “toxic” plastics listing, with a Supreme Court appeal pending. Full report due early 2027.",
+   "tags": [
+    "Canada",
+    "post-consumer recycled (PCR)",
+    "plastic packaging",
+    "investment",
+    "policy uncertainty"
+   ],
+   "themes": [
+    "Driver: Capacity moves & investment",
+    "Driver: Recycled content & claims"
+   ],
+   "regions": [
+    "Canada"
+   ],
+   "next_action": "",
+   "action": null
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "regulation-compliance",
+   "pillar_name": "Regulations & Compliance",
+   "rank": 2,
+   "title": "Official Journal publishes suspension of packaging authorised representative requirement",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcU5lc1QtQy1xM2dCRkJ4a2tyQlRGczZBcjlZLTZlTFVTa2N6ZkZQbUVLUmNnV25oWm9QSEVSSkNZTFh0c1VKcGlIN1VacjZKSWs3UDVjSEVCNjRDMnIxR3VFZWVacURiVnEtRWdfS1RCRlpXaXNQa1g5MWhvUERqdWVLd1F0TkNNQVBReWtBQWo1dy1vMGRDY0hXa3ljNG0yRXdLSnlMd0hnWWJYeXpyaTBmRVdKTk0tWmNGbjFjb3I2V19GaGFnTnJHaUl0czdOZjJDUWF6ZER3WE1kUTlfbjI5UQ?oc=5",
+   "score": 6.0,
+   "channel": "rss",
+   "source": "EU regulatory sources",
+   "published": "2026-12-23",
+   "summary": "The Official Journal has published an amendment suspending the authorised representative requirement under EU packaging rules, according to a European Commission environment page headline. The supplied material does not specify the suspension's scope, duration, affected producer categories or transition deadlines, and it is flagged as relevant to producers placing packaged goods, including plastic packaging, on the EU market.",
+   "tags": [
+    "packaging regulation",
+    "EU",
+    "PPWR",
+    "EPR",
+    "compliance"
+   ],
+   "themes": [
+    "Driver: EPR & packaging law"
+   ],
+   "regions": [
+    "European Union"
+   ],
+   "next_action": "Check the Official Journal text for the legal basis, scope, duration, producer categories and application date, and compare it with any existing representative appointments.",
+   "action": "Verify"
   }
  ],
  "items": [
@@ -9101,6 +9259,278 @@
    ],
    "next_action": "Obtain the full Commission guidance and verify its scope, applicable dates, and documentation requirements against the Single-Use Plastics Directive.",
    "action": "Request evidence"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "sustainable-materials",
+   "pillar_name": "Sustainable Materials",
+   "rank": 1,
+   "title": "H&M Ends Reported $600mn Recycled Polyester Deal With Syre",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ242cmcyZi1pSHNZZlRHUEEweTNuSms3ZW43eHVIMnBvTGhjOHJmRG9Ma3pZeC02dkVac0JOSFV4WGVfTVk1X2lmeUxsRFF3REV2MmVyWi0yQTN5OXh6eURWYzdFWlc0Z1pyNnhkOFYwNndVaTNSTkptNkxDNmhZUEREVHhaZw?oc=5",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "Customer value and product design",
+   "published": "2026-12-22",
+   "summary": "Textile Today reports, in a headline-only item, that H&M has ended a $600mn recycled polyester arrangement with supplier Syre. No article body was supplied, so the contract structure, volumes, timelines, material grades and stated rationale are absent from the supplied material, and the $600mn figure is not independently verified here.",
+   "tags": [
+    "recycled polyester",
+    "rPET",
+    "offtake agreement",
+    "apparel textiles",
+    "syre"
+   ],
+   "themes": [
+    "Polymer: PET / polyester",
+    "Driver: Textiles"
+   ],
+   "regions": [],
+   "next_action": "Track statements from H&M and Syre confirming the contract status and any revised offtake volumes before adjusting recycled polyester sourcing assumptions.",
+   "action": "Track"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "recycling-tech",
+   "pillar_name": "Recycling Technologies",
+   "rank": 1,
+   "title": "US packaging share of recycling stream rises to 51%, TRP says",
+   "url": "https://resource-recycling.com/recycling/2026/12/21/sorted-how-to-reduce-holiday-waste/",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "Resource Recycling",
+   "published": "2026-12-21",
+   "summary": "The Recycling Partnership (TRP) says its 2026 State of Recycling Report found packaging—cardboard, plastic containers and aluminum cans—rose to 51% of the US recycling stream from 39% six years earlier, partly on e-commerce and shipping, while households generate about 705 lb/yr of collected recyclables plus film and flexible material. TRP also cites Springdale, Arkansas results of an 89% bin-use rate among in-home bin recipients, +23% set-out and -6% unacceptable material after on-cart feedback, mailers and standardized labels; methodology and material-level detail are absent from the supplied excerpt.",
+   "tags": [
+    "recycling",
+    "packaging",
+    "film and flexible",
+    "contamination",
+    "US",
+    "consumer education"
+   ],
+   "themes": [
+    "Driver: M&A & partnerships"
+   ],
+   "regions": [
+    "United States"
+   ],
+   "next_action": "Request the full 2026 report methodology and material-level tables, and confirm Springdale's baseline and measurement period before citing the case study.",
+   "action": "Request evidence"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "material-performance",
+   "pillar_name": "Material Performance",
+   "rank": 1,
+   "title": "Daicel Launches Laperos LCP Grade for EV Insert-Molded Parts",
+   "url": "https://www.plasticstoday.com/automotive-mobility/daicel-targets-ev-molding-with-new-lcp",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "PlasticsToday",
+   "published": "2026-12-21",
+   "summary": "Daicel has introduced a new Laperos liquid crystal polymer (LCP) grade aimed at EV insert-molded components, stating aims of improved heat shock performance, flow, design flexibility and productivity. The supplied announcement contains no quantified property data, comparison baseline, qualification status or availability timing.",
+   "tags": [
+    "LCP",
+    "insert molding",
+    "EV automotive",
+    "daicel"
+   ],
+   "themes": [
+    "Driver: Automotive & EV"
+   ],
+   "regions": [],
+   "next_action": "Request the datasheet and test conditions (heat-shock cycling range, flow measurements, mold-trial data) and ask about commercial availability and automotive qualification status before shortlisting the grade.",
+   "action": "Request evidence"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "future-materials",
+   "pillar_name": "Future Materials",
+   "rank": 1,
+   "title": "Pollen AM, Rheon Labs pair strain-rate-sensitive polymers with pellet 3D printing",
+   "url": "https://www.plasticstoday.com/3d-printing/pellet-3d-printing-leverages-rheon-polymer-for-comfort-impact-resistance",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "PlasticsToday",
+   "published": "2026-12-24",
+   "summary": "Pollen AM and Rheon Labs are applying strain-rate-sensitive polymers to pellet 3D printing to make lighter, impact-damping protective components without tooling, according to the supplied material. The source does not provide polymer grades, specifications, test conditions, quantified performance, production scale, or adoption details.",
+   "tags": [
+    "pellet 3D printing",
+    "strain rate sensitive polymers",
+    "impact protection",
+    "additive manufacturing",
+    "Rheon Labs"
+   ],
+   "themes": [],
+   "regions": [],
+   "next_action": "Request sample parts and test data from Pollen AM or Rheon Labs on strain-rate response, interlayer strength, and repeatability before any specification change.",
+   "action": "Request evidence"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "supply-chain",
+   "pillar_name": "Supply Chain & Feedstock",
+   "rank": 1,
+   "title": "Canada Plastics Pact study: 30% recycled content needs CAD $1B, policy certainty",
+   "url": "https://resource-recycling.com/plastics/2026/12/22/policy-is-both-lever-and-risk-canada-pact-says/",
+   "score": 6.0,
+   "channel": "rss",
+   "source": "Resource Recycling",
+   "published": "2026-12-22",
+   "summary": "Canada Plastics Pact’s November executive summary, by Delphi from about 50 interviews and modeling, estimates Canadian plastic packaging post-consumer recycled (PCR) content at 5% in 2025 and models a 30% scenario requiring about CAD $1 billion in one-time sorting and recycling capacity investment, adding about CAD $855 million in annual direct GDP and 6,420 direct jobs. It calls policy the biggest lever for circular investment and a key risk, noting the federal recycled-content mandate has stalled amid litigation over the “toxic” plastics listing, with a Supreme Court appeal pending. Full report due early 2027.",
+   "tags": [
+    "Canada",
+    "post-consumer recycled (PCR)",
+    "plastic packaging",
+    "investment",
+    "policy uncertainty"
+   ],
+   "themes": [
+    "Driver: Capacity moves & investment",
+    "Driver: Recycled content & claims"
+   ],
+   "regions": [
+    "Canada"
+   ],
+   "next_action": "",
+   "action": null
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "supply-chain",
+   "pillar_name": "Supply Chain & Feedstock",
+   "rank": 2,
+   "title": "DuPont plans Nelipak acquisition for sterile-barrier medical packaging",
+   "url": "https://www.plasticstoday.com/medical/dupont-expands-medical-packaging-with-nelipak-acquisition",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "PlasticsToday",
+   "published": "2026-12-21",
+   "summary": "Plasticstoday reports that DuPont's planned acquisition of Nelipak would strengthen its medical packaging portfolio, expand healthcare sales and add what the company describes as a fast-growing sterile-barrier packaging platform. The supplied material gives no deal value, timeline, site or capacity details, or regulatory information.",
+   "tags": [
+    "medical packaging",
+    "sterile barrier packaging",
+    "M&A",
+    "duPont",
+    "nelipak",
+    "healthcare"
+   ],
+   "themes": [
+    "Driver: Capacity moves & investment",
+    "Driver: M&A & partnerships",
+    "Driver: Medical & healthcare"
+   ],
+   "regions": [],
+   "next_action": "Monitor DuPont and Nelipak announcements for deal timing, site ownership and any change to sterile-barrier product grades, and confirm with current suppliers before revisiting qualified sources.",
+   "action": "Track"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "regulation-compliance",
+   "pillar_name": "Regulations & Compliance",
+   "rank": 1,
+   "title": "Congress passes recycling grants and plastics data mandates",
+   "url": "https://resource-recycling.com/policy-now/2026/12/22/congress-passes-recycling-grants-data-mandates/",
+   "score": 8.0,
+   "channel": "rss",
+   "source": "Resource Recycling",
+   "published": "2026-12-22",
+   "summary": "The Sam Graves Water Resources Development Act of 2026 (HR 11424), passed by both chambers (Senate Dec. 19) and awaiting signature, authorizes $30 million/year for rural recycling grants in fiscal 2027–2031 and extends EPA Solid Waste Infrastructure for Recycling (SWIFR) grants through 2030. It codifies a federal recycling definition and directs EPA, within two to three years, to inventory MRFs by state, report domestic and export per-ton bale prices including plastics, study decade-long diversion including plastics, and report on compostable packaging; the funds are authorized, not appropriated.",
+   "tags": [
+    "US federal legislation",
+    "recycling policy",
+    "plastics recycling",
+    "MRF data reporting",
+    "SWIFR grants"
+   ],
+   "themes": [
+    "Polymer: Bio-based & biodegradable",
+    "Driver: Resin prices & feedstock"
+   ],
+   "regions": [
+    "United States"
+   ],
+   "next_action": "Track signature status and EPA implementation notices, and verify the planned scope of plastics bale-price and MRF reporting before relying on it for sourcing or qualification.",
+   "action": "Track"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "regulation-compliance",
+   "pillar_name": "Regulations & Compliance",
+   "rank": 2,
+   "title": "Official Journal publishes suspension of packaging authorised representative requirement",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcU5lc1QtQy1xM2dCRkJ4a2tyQlRGczZBcjlZLTZlTFVTa2N6ZkZQbUVLUmNnV25oWm9QSEVSSkNZTFh0c1VKcGlIN1VacjZKSWs3UDVjSEVCNjRDMnIxR3VFZWVacURiVnEtRWdfS1RCRlpXaXNQa1g5MWhvUERqdWVLd1F0TkNNQVBReWtBQWo1dy1vMGRDY0hXa3ljNG0yRXdLSnlMd0hnWWJYeXpyaTBmRVdKTk0tWmNGbjFjb3I2V19GaGFnTnJHaUl0czdOZjJDUWF6ZER3WE1kUTlfbjI5UQ?oc=5",
+   "score": 6.0,
+   "channel": "rss",
+   "source": "EU regulatory sources",
+   "published": "2026-12-23",
+   "summary": "The Official Journal has published an amendment suspending the authorised representative requirement under EU packaging rules, according to a European Commission environment page headline. The supplied material does not specify the suspension's scope, duration, affected producer categories or transition deadlines, and it is flagged as relevant to producers placing packaged goods, including plastic packaging, on the EU market.",
+   "tags": [
+    "packaging regulation",
+    "EU",
+    "PPWR",
+    "EPR",
+    "compliance"
+   ],
+   "themes": [
+    "Driver: EPR & packaging law"
+   ],
+   "regions": [
+    "European Union"
+   ],
+   "next_action": "Check the Official Journal text for the legal basis, scope, duration, producer categories and application date, and compare it with any existing representative appointments.",
+   "action": "Verify"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "regulation-compliance",
+   "pillar_name": "Regulations & Compliance",
+   "rank": 3,
+   "title": "EFSA item on microbiological risks of replacing produce plastic packaging",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmVGRjBQWml0dXNVdjAwWjVPbnRWdm5UYmNYUi1udWRyblY0VzRGTWEzRWRWNXpQcEFtZVdERkMteUZUOU1VSVlLQUFiMktOaTJRY3RVNmRXQlVxc25vQjk3ODlnaV8tTVJOZV9pTDByanM3NVBjb1Bma1pXVDZnMU5hdkZhUFU4b3UwQVgxWU1ERjl1UWpYR0RLSkJCRWNrdHZXcF9RcDU5VTd4cjRtdzAxTHZlNWV2X1FGM005RWc1Qncy?oc=5",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "EU regulatory sources",
+   "published": "2026-12-21",
+   "summary": "An EFSA-titled item addresses the microbiological implications of replacing single-use plastic packaging for fresh produce, tagged to EU regulatory sources. Only the title is present in the supplied material; no scope, method, findings, publication date or document type (opinion, report or event) is available.",
+   "tags": [
+    "single use packaging",
+    "fresh produce",
+    "food safety",
+    "EFSA",
+    "EU regulation"
+   ],
+   "themes": [
+    "Driver: EPR & packaging law"
+   ],
+   "regions": [
+    "European Union"
+   ],
+   "next_action": "Track the EFSA item for its full text and confirm whether it is a scientific opinion, report or event, then check its scope against the specific produce categories and packaging formats under review.",
+   "action": "Track"
+  },
+  {
+   "issue": "2026-12-27",
+   "pillar": "research-patents",
+   "pillar_name": "Research & Patents",
+   "rank": 1,
+   "title": "Aluminum catalyst claimed to build long chains in recyclable sulfur-containing plastics",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMlV4VlA1ems0bk0zTERKMWUzWXRSR3MxTndvS3BiR1RkY0o0U3h0dUJFRTg5SmdjbXNndHJVRHM4eVlqNTFTTnRheFR3UDRiMlJnUXotNzJhTkxNbTBPSXR2ZmtnbWY1Ty1wOFlrc2R0Y3g1NENGMTFWQWxEdEtWOXpNM0ZoUkk?oc=5",
+   "score": 5.0,
+   "channel": "rss",
+   "source": "PCR and renewable materials",
+   "published": "2026-12-23",
+   "summary": "A Phys.org headline states that an aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics. The supplied material contains only the linked headline, with no methods, chain-length or molecular-weight data, peer-review details, or scale. Those details are absent from the supplied material.",
+   "tags": [
+    "sulfur containing polymers",
+    "aluminum catalyst",
+    "recyclable plastics",
+    "polymer synthesis",
+    "research"
+   ],
+   "themes": [],
+   "regions": [],
+   "next_action": "Track the Phys.org item for a link to the primary study, then check its methods, molecular-weight evidence, recyclability test conditions, and scale.",
+   "action": "Track"
   }
  ]
 }
